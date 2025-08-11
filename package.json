@@ -1,0 +1,12 @@
+{
+  "name": "encrypted-portfolio",
+  "version": "1.0.0",
+  "description": "A static encrypted portfolio website.",
+  "main": "script.js",
+  "scripts": {
+    "encrypt": "node encrypt.js"
+  },
+  "dependencies": {
+    "crypto-js": "^4.1.1"
+  }
+}

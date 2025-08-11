@@ -1,0 +1,37 @@
+body {
+  background-color: #1A1A1A;
+}
+
+#case-container {
+  padding-top: 40px;
+}
+
+.case-header {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #333;
+}
+
+.case-header h2 {
+  font-size: 3rem;
+  margin: 0;
+  color: #fff;
+}
+
+.case-body {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  color: #ccc;
+}
+
+.case-body h3 {
+  color: #fff;
+}
+
+.case-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
